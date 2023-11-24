@@ -1,4 +1,4 @@
-Медиаплеер
+![](https://avatars.dzeninfra.ru/get-zen_doc/29030/pub_5bb0f9791f55fb00a91a3763_5bb0f9e478a80a00a9693092/scale_1200)Медиаплеер
 
 Описание:
 
